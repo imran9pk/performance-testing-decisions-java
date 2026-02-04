@@ -75,9 +75,3 @@ For this reason, the dataset is designed to be used in conjunction with direct s
 ## Intended Use
 
 The dataset supports evidence based analysis of performance testing practices and is particularly suited for studies that emphasize interpretation, validation, and feedback generation. It is not intended as a benchmark for predictive accuracy or as a ground truth for optimal performance testing decisions.
-
-## Notes
-
-- The repository does not contain the source code of the analyzed projects, it provides the information necessary to retrieve the relevant versions.
-- No assumptions are made about the correctness or completeness of the observed performance testing strategies.
-- All analyses should account for the historical and contextual nature of the collected data.
