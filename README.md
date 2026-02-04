@@ -35,6 +35,14 @@ This file contains method level and class level static metrics extracted from Ja
 
 The performance testing labels reflect historical developer decisions observed in the analyzed projects and should be interpreted as practical choices made under real world constraints, rather than as optimal or comprehensive testing outcomes.
 
+## Reference for Static Feature Definitions
+
+The static source code features included in `metrics_combined_all.csv` are defined and described in a dedicated table in our companion paper. For the exact meaning of each feature, along with the grouping into categories, consult **Table 1 (Collected source code features)** in the following article:
+
+- Muhammad Imran, Vittorio Cortellessa, Davide Di Ruscio, Riccardo Rubei, Luca Traini. *Is code coverage of performance tests related to source code features? An empirical study on open-source Java systems.* **Empirical Software Engineering**, 30(6):157, 2025. 
+
+Paper link: https://link.springer.com/article/10.1007/s10664-025-10712-3
+
 ### 2. `benchmarks_repo_tags.csv`
 
 This file provides the information needed to locate the exact versions of the Java projects used during data collection. For each project, it includes:
