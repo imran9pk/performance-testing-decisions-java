@@ -12,6 +12,10 @@ The repository contains two primary CSV files.
 
 ### 1. `metrics_combined_all.csv`
 
+The full method-level metrics dataset (`metrics_combined_all.csv`) is provided as a release artifact due to its size and can be downloaded from the GitHub Releases page:
+
+https://github.com/imran9pk/performance-testing-decisions-java/releases
+
 This file contains method level and class level static metrics extracted from Java source code. Each row corresponds to a single method and includes:
 
 #### Method level information, such as
